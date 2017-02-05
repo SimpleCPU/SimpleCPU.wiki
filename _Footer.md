@@ -1,1 +1,0 @@
-Next [Installing SimpleCPU](https://github.com/SimpleCPU/SimpleCPU/wiki/Installing-SimpleCPU)
