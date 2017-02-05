@@ -13,3 +13,5 @@ Here is the list of some of the projects and planned future work to be carried o
 5. Developing memory hierarchy by adding caches to the CPUs and C-model to create a multi-core system
 
 6. Developing various branch predictor and hardware prefetcher algorithms and adding flow to measure performance numbers 
+
+7. Floating point support
