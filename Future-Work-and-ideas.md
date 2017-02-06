@@ -4,6 +4,7 @@ Here is the list of some of the projects and planned future work to be carried o
 
 * **Adding Floating point instructions to the current implementations**
 
+
 * **Implementing Tomasulo's Algorithm based Out-of-Order Core as well as C-model**
 
 * **Developing a new processor impelmentation**
