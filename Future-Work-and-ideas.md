@@ -12,6 +12,6 @@ Here is the list of some of the projects and planned future work to be carried o
 
 * **Developing memory hierarchy by adding caches to the CPUs and C-model to create a multi-core system**
 
-* **Developing various branch predictor and hardware prefetcher algorithms and adding flow to measure performance numbers **
+* **Developing various branch predictor and hardware prefetcher algorithms and adding flow to measure performance numbers**
 
 * **Adding virtualisation support to the processor and the C-model**
