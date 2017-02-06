@@ -2,9 +2,11 @@
 
 Here is the list of some of the projects and planned future work to be carried out in SimpleCPU project.
 
-* **Floating point support**
+* **Adding Floating point instructions to the current implementations**
 
 * **Implementing Tomasulo's Algorithm based Out-of-Order Core as well as C-model**
+
+* **Developing a new processor impelmentation**
 
 * **Converting the current C-models into an object-oriented platform**
 
