@@ -52,16 +52,16 @@ Here is the list of some of the projects and planned future work to be carried o
 
 ###**Developing various branch predictor and hardware prefetcher algorithms and adding flow to measure performance numbers**
 
-**Description:** 
+**Description:** There are number of interesting branch predictor and hardware prefetcher algorithms. These RTL blocks are usually added for optimising processor performance and hence don't cause any functional errors. The development of such blocks should be parameterized such that the end user should be able to plug it in any of the implementations. Since these modules are responsible for improving performance - the project should also implement a flow to measure these performance numbers. 
 
-**Skills Required:**
+**Skills Required:** Advanced Computer Architecture, C/C++, Verilog/VHDL
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
-###**Adding virtualisation support to the processor and the C-model**
+###**Adding virtual memory support to the processor and the C-model**
 
-**Description:**
+**Description:** Most of the modern day processors support a hardware based virtual address to physical address mapping. The project involves developing the Translation Look-aside buffers and a complete Memory Management Unit (MMU) module to enable virtual memory support to the processor. The modules should be generic enough to support binding with caches as well. 
 
-**Skills Required:**
+**Skills Required:** C/C++, Verilog/VHDL, Computer Architecture
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
