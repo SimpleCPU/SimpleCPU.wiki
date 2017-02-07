@@ -12,23 +12,23 @@ Here is the list of some of the projects and planned future work to be carried o
 
 ###**Implementing Tomasulo's Algorithm based Out-of-Order Core**
 
-**Description:**
+**Description:** Tomasulo’s algorithm is a computer architecture hardware algorithm for dynamic scheduling of instructions that allows out-of-order execution, designed to efficiently utilize multiple execution units. This could be used to create one of the most simplistic out-of-order core. There are many researchers currently working on optimising the instruction throughput hence it becomes essential to have an out-of-order core implementation within SimpleCPU. The project involves advanced computer architecture knowledge along with a good control over Verilog and C. 
 
-**Skills Required:**
+**Skills Required:** Advanced Computer Architecture, Verilog, C
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
 ###**Developing a new processor impelmentation**
 
-**Description:**
+**Description:** SimpleCPU repo currently contains the MIPS single-cycle and pipeline implementations only. Though most of the universities use MIPS in their Computer Architecture labs, it would be good to have other implementations as well. RISC-V, LC-3b machine could be some of the cores which would make a good project. The project would involve updating the hex_gen tool, C-models and the HDL implementation. 
 
-**Skills Required:**
+**Skills Required:** C/C++, Verilog/VHDL
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
-###**Converting the current C-models into an object-oriented platform**
+###**Converting the current C-models/hex gen into an object-oriented platform**
 
-**Description:**
+**Description:** The
 
 **Skills Required:**
 
