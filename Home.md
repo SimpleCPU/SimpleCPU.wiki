@@ -9,6 +9,15 @@ SimpleCPU focuses on the fundamentals. Everything has been written from scratch 
 
 Our goal is to enable system-designers and researchers to rapidly evaluate new ideas in the field of processor design, memory hierarchy, cache design and other aspects involved in computer architecture research. We want to enable designers to quickly add the new module to the existing RTL and the models and test the new solution effectively. Along with this, SimpleCPU organisation is also in contact with many of the universities to adopt SimpleCPU as part of the labs for Computer architecture courses. This would give students a great insight on the entire design and verification flow for system-on-chips. 
 
+Links
+=====
+
+[[Project Main Page|https://simplecpu.github.io//]] |
+[[Mailing list|http://groups.google.com/group/simplecpu]] |
+[[Download current version|https://github.com/SimpleCPU/SimpleCPU/archive/master.zip]] |
+[[Issues tracker|https://github.com/SimpleCPU/SimpleCPU/issues]] |
+[[Release Notes|https://github.com/SimpleCPU/SimpleCPU/releases]]
+
 Brief Overview
 --------------
 SimpleCPU repository consists of three main parts:
