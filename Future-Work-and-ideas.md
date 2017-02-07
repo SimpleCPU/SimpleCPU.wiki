@@ -28,31 +28,31 @@ Here is the list of some of the projects and planned future work to be carried o
 
 ###**Converting the current C-models/hex gen into an object-oriented platform**
 
-**Description:** The
+**Description:** All the C-models as well as the hex-gen tools have been written in pure C. For code re-usability it would be essential to convert the current implementation into an object oriented version preferably using C++. The student is expected to come up with the entire class flow framework and then integrate the same to the SimpleCPU project. 
 
-**Skills Required:**
+**Skills Required:** C++, Object Oriented Concepts, Basic Computer Architecture
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
 ###**Developing Universal Verification Methodology (UVM) based testbenches for advanced verification**
 
-**Description:**
+**Description:** UVM has become the standard methodology to test and verify the HDL code for integrated circuits. The UVM class library brings much automation to the SystemVerilog language such as sequences and data automation features (packing, copy, compare) etc. The project involves converting the current testbenches into an UVM based methodology. The project requires a good command on systemVerilog as well as verilog. 
 
-**Skills Required:**
+**Skills Required:** Advanced System Verilog, UVM
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
 ###**Developing memory hierarchy by adding caches to the CPUs and C-model to create a multi-core system**
 
-**Description:**
+**Description:** The current processor implementations lack Caches and support for multi-core simulation. It would make an interesting project to implement both the L1 I-side and D-side caches and an external L2 cache (which may act like a snoop filter as well). Once these components are added the project could be further extended to include a multi-core implementation as well. This would require updates to the SimpleCPU testbench infrastructure to support multi-core simulations. 
 
-**Skills Required:**
+**Skills Required:** Verilog, Advanced Computer Architecture, Multi-core simulations
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
 ###**Developing various branch predictor and hardware prefetcher algorithms and adding flow to measure performance numbers**
 
-**Description:**
+**Description:** 
 
 **Skills Required:**
 
