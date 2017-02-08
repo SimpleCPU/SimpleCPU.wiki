@@ -83,3 +83,13 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Skills Required:** C/C++, Verilog/VHDL, Computer Architecture
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
+
+###**Adding atomic load linked and store conditional instructions to MIPS**
+
+**Description:** Atomic instructions are special hardware instructions that perform an operation on one or more memory locations atomically. An atomic operation either succeeds or fails in its entirety, regardless of what instructions are being executed by other processors. In MIPS there are paired instructions, Load Linked and Store Conditional, that can be used to perform atomic read-modify-write of word and doubleword cached memory locations. Addition of these instructions would ensure the coded sequences to have one of several synchronization primitives, including test-and-set, bit-level locks, semaphores, and sequencers/event counts. 
+
+**Links:** [ISA](http://www.cs.cmu.edu/afs/cs/academic/class/15740-f97/public/doc/mips-isa.pdf)
+
+**Skills Required:** C/C++, Verilog/VHDL, Synchronization 
+
+**Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
