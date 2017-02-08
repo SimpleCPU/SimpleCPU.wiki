@@ -1,0 +1,1 @@
+## Some of the Frequently Asked Questions regarding SimpleCPU
