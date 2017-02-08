@@ -2,6 +2,10 @@
 
 Here is the list of some of the projects and planned future work to be carried out in SimpleCPU project.
 
+###**Your own project**
+
+If you have a project idea relevant to SimpleCPU, don’t worry that it’s not listed here. For a good student with an interesting project we’ll almost definitely have an appropriate mentor. You are strongly recommended to get in touch either on the mailing list or directly to discuss the idea though.
+
 ###**Adding Floating point instructions to the current implementations**
 
 **Description:** The current MIPS implementations (both single-cycle and 5-stage pipeline) do not have the floating point unit integrated. Most of the modern day processors support floating point instructions and even the MIPSISA provides support for the same. Adding a simple FP adder, multiplier, etc should be enough for the project. The project would require similar updates to the C-model as well which would help in checking the progress on the RTL. 
