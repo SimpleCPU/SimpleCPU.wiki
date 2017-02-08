@@ -4,7 +4,7 @@ Here is the list of some of the projects and planned future work to be carried o
 
 ###**Your own project**
 
-If you have a project idea relevant to SimpleCPU, don’t worry that it’s not listed here. For a good student with an interesting project we’ll almost definitely have an appropriate mentor. You are strongly recommended to get in touch either on the mailing list or directly to discuss the idea though.
+If you have a project idea relevant to SimpleCPU or you feel that the project would benefit other students learning Computer Architecture, don’t worry if it’s not listed here. For a good student with an interesting project we’ll almost definitely have an appropriate mentor. You are strongly recommended to get in touch either on the mailing list or directly to discuss the idea though.
 
 ###**Adding Floating point instructions to the current implementations**
 
