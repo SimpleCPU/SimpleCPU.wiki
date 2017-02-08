@@ -1,4 +1,4 @@
-# Future Work
+## Future Work (in no particular order)
 
 Here is the list of some of the projects and planned future work to be carried out in SimpleCPU project.
 
