@@ -28,7 +28,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [System Architecture](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/tomasulo.png), [Tomasulo Algorithm](https://en.wikipedia.org/wiki/Tomasulo_algorithm)
 
-**Contact:** [Rahul Behl](raulbehl@gmail.com)
+**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
 ###**Developing a new processor implementation**
 
@@ -40,7 +40,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [RISCV ISA](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-54.pdf), [LC3b ISA] (https://courses.engr.illinois.edu/ece411/mp/LC3b_ISA.pdf)
 
-**Contact:** [Sanchi Gupta](guptasanchi2007@gmail.com), [Dhruv](dhruvbhl@gmail.com)
+**Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com), [Dhruv](mailto:dhruvbhl@gmail.com)
 
 ###**Documentation, Examples and Tutorials**
 
@@ -50,7 +50,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Skills Required:** C/C++, Verilog
 
-**Contact:** [Sanchi Gupta](guptasanchi2007@gmail.com)
+**Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com)
 
 ###**Converting the current C-models/hex gen into an object-oriented platform**
 
@@ -60,7 +60,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Skills Required:** C++, Object Oriented Concepts, Basic Computer Architecture
 
-**Contact:** [Dhruv](dhruvbhl@gmail.com)
+**Contact:** [Dhruv](mailto:dhruvbhl@gmail.com)
 
 ###**Developing Universal Verification Methodology (UVM) based testbenches for advanced verification**
 
@@ -72,7 +72,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [UVM Basics](https://www.doulos.com/knowhow/sysverilog/uvm/)
 
-**Contact:** [Rahul Behl](raulbehl@gmail.com)
+**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
 ###**Developing memory hierarchy by adding caches to the CPUs and models to create a multi-core system**
 
@@ -84,7 +84,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [Cache Architecture](https://cseweb.ucsd.edu/classes/fa14/cse240A-a/pdf/08/CSE240A-MBT-L15-Cache.ppt.pdf)
 
-**Contact:** [Rahul Behl](raulbehl@gmail.com)
+**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
 ###**Developing various branch predictor and hardware prefetcher algorithms and adding flow to measure performance numbers**
 
@@ -96,7 +96,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [Branch Prediction techniques in MIPS](http://home.deib.polimi.it/silvano/FilePDF/ARC-MULTIMEDIA/Lesson_2_Branch_Prediction.pdf), [Prefetching Techniques](http://www.ece.cmu.edu/~ece447/s15/lib/exe/fetch.php?media=onur-447-spring15-lecture25-prefetching-afterlecture.pdf)
 
-**Contact:** [Sanchi Gupta](guptasanchi2007@gmail.com), [Rahul Behl](raulbehl@gmail.com)
+**Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com), [Rahul Behl](mailto:raulbehl@gmail.com)
 
 ###**Adding virtual memory support to the processor and the C-model**
 
@@ -108,7 +108,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [Paging hardware](http://surendar.chandrabrown.org/teach/spr08/cse30341/videos/Lecture20.pdf)
 
-**Contact:** [Dhruv](dhruvbhl@gmail.com), [Rahul Behl](raulbehl@gmail.com)
+**Contact:** [Dhruv](mailto:dhruvbhl@gmail.com), [Rahul Behl](mailto:raulbehl@gmail.com)
 
 ###**Adding atomic load linked and store conditional instructions to MIPS**
 
@@ -120,7 +120,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [ISA](http://www.cs.cmu.edu/afs/cs/academic/class/15740-f97/public/doc/mips-isa.pdf)
 
-**Contact:** [Rahul Behl](raulbehl@gmail.com)
+**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
 ***Still got questions? Check out our [FAQ](https://github.com/SimpleCPU/SimpleCPU/wiki/FAQs) page to get some help :)***
 
