@@ -1,9 +1,9 @@
 Welcome to the SimpleCPU wiki!
 
 <a id="what-is-SimpleCPU"></a>
-What is SimpleCPU?
+What is [SimpleCPU](https://simplecpu.github.io/)?
 -----------------
-SimpleCPU is a CPU design and verification platform with a bunch of design and verification tools / designs under its hood. SimpleCPU is aimed towards students and researchers, helping them learn and easily carry out CPU simulations in an intuitive way. Being an open source project makes it easier for one to get an indepth understanding of the the underlying concepts by glossing at the source.
+[SimpleCPU](https://simplecpu.github.io/) is a CPU design and verification platform with a bunch of design and verification tools / designs under its hood. SimpleCPU is aimed towards students and researchers, helping them learn and easily carry out CPU simulations in an intuitive way. Being an open source project makes it easier for one to get an indepth understanding of the the underlying concepts by glossing at the source.
 
 SimpleCPU focuses on the fundamentals. Everything has been written from scratch such as ALUs, multipliers, decoders etc.
 
@@ -138,3 +138,8 @@ vsim -c top_tb -sv_lib iss -do "onElabError resume;  run -all; exit" | tee sim.l
 ```
 
 The entire simulation can be carried out by simply running the "run.pl" perl script. The script compiles the model version and dumps the .so file used by the simulator for C-DPI calls. If there aren't any errors during make, the HDL code is then compiled and simulated. From the above simulation log it is quite evident that both model and RTL are simulating the same set of instructions and as the instruction retires the values are compared to remove any differences between the two implementations. The simulation is finished once the testbench detects the "syscall" instruction with register R2 containing the value 10.
+
+License
+-------
+
+Checkout the following [License](https://github.com/SimpleCPU/SimpleCPU/blob/master/LICENSE) file to know more. 
