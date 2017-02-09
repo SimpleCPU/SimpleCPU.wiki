@@ -26,7 +26,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
-###**Developing a new processor impelmentation**
+###**Developing a new processor implementation**
 
 **Description:** SimpleCPU repo currently contains the MIPS single-cycle and pipeline implementations only. Though most of the universities use MIPS in their Computer Architecture labs, it would be good to have other implementations as well. RISC-V, LC-3b machine could be some of the cores which would make a good project. The project would involve updating the hex_gen tool, C-models and the HDL implementation. 
 
