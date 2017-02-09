@@ -1,4 +1,4 @@
-## Future Work (in no particular order)
+## Project Ideas (in no particular order)
 
 Here is the list of some of the projects and planned future work to be carried out in SimpleCPU project. Please do check our [Project Timeline](https://github.com/SimpleCPU/SimpleCPU/wiki/Project-Timeline) wiki page to get a better grab on the project. 
 
