@@ -54,7 +54,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
-###**Developing memory hierarchy by adding caches to the CPUs and C-model to create a multi-core system**
+###**Developing memory hierarchy by adding caches to the CPUs and models to create a multi-core system**
 
 **Description:** The current processor implementations lack Caches and support for multi-core simulation. It would make an interesting project to implement both the L1 I-side and D-side caches and an external L2 cache (which may act like a snoop filter as well). Once these components are added the project could be further extended to include a multi-core implementation as well. This would require updates to the SimpleCPU testbench infrastructure to support multi-core simulations. 
 
