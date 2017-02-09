@@ -141,5 +141,5 @@ Writing a good project proposal is the most essential part. You have to elaborat
 * Project Abstract
 * Detailed project description
 * Detailed Project Timeline, goals and milestones
-* Your contribution to BinPy (solved issues, bugs, docs, etc)
+* Your contribution to SimpleCPU (solved issues, bugs, docs, etc)
 * Any other information that you find relevant which would amaze us
