@@ -122,6 +122,8 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
+### Still got questions? Check out our [FAQ](https://github.com/SimpleCPU/SimpleCPU/wiki/FAQs) page to get some help :)
+
 ##Project Proposal Template
 
 Writing a good project proposal is the most essential part. You have to elaborate your project and yet be brief about it. When applying for SimpleCPU the project proposal must follow the following template:
