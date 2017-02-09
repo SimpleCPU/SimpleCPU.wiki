@@ -122,7 +122,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
-### Still got questions? Check out our [FAQ](https://github.com/SimpleCPU/SimpleCPU/wiki/FAQs) page to get some help :)
+***Still got questions? Check out our [FAQ](https://github.com/SimpleCPU/SimpleCPU/wiki/FAQs) page to get some help :)***
 
 ##Project Proposal Template
 
