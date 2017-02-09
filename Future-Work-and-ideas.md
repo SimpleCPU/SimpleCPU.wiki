@@ -42,6 +42,16 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
+###**Documentation, Examples and Tutorials**
+
+**Description:** SimpleCPU is a great tool for hardware designers and students who want to design and learn about processor architecture. It reduces the work effort required as SimpleCPU helps the students by using intuitive simulation techniques. It is a great way to make students understand the entire flow for processor architecture design. But the SimpleCPU library lacks a good tutorial/lab section. So most of the time, people find it difficult to understand the underlying concept without actually implementing it. We would like someone to study SimpleCPU code-base properly and make a proper lab tutorial and documentation for SimpleCPU.
+
+**Difficulty:** Beginner 
+
+**Skills Required:** C/C++, Verilog
+
+**Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
+
 ###**Converting the current C-models/hex gen into an object-oriented platform**
 
 **Description:** All the C-models as well as the hex-gen tools have been written in pure C. For code re-usability it would be essential to convert the current implementation into an object oriented version preferably using C++. The student is expected to come up with the entire class flow framework and then integrate the same to the SimpleCPU project. 
