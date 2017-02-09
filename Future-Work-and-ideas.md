@@ -8,7 +8,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 ###**Adding Floating point instructions to the current implementations**
 
-**Description:** The current MIPS implementations (both single-cycle and 5-stage pipeline) do not have the floating point unit integrated. Most of the modern day processors support floating point instructions and even the MIPSISA provides support for the same. Adding a simple FP adder, multiplier, etc should be enough for the project. The project would require similar updates to the C-model as well which would help in checking the progress on the RTL. 
+**Description:** The current MIPS implementations (both single-cycle and 5-stage pipeline) do not have the floating point unit integrated. Most of the modern day processors support floating point instructions and even the MIPSISA provides support for the same. Adding a simple FP adder, multiplier, etc would make a great project. The project would require similar updates to the C-model as well which would help in checking the progress on the RTL. 
 
 **Difficulty:** Intermediate 
 
