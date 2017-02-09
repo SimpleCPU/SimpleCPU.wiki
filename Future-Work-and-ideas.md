@@ -1,6 +1,6 @@
 ## Future Work (in no particular order)
 
-Here is the list of some of the projects and planned future work to be carried out in SimpleCPU project.
+Here is the list of some of the projects and planned future work to be carried out in SimpleCPU project. Please do check our [Project Timeline](https://github.com/SimpleCPU/SimpleCPU/wiki/Project-Timeline) wiki page to get a better grab on the project. 
 
 ###**Your own project**
 
@@ -10,9 +10,11 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Description:** The current MIPS implementations (both single-cycle and 5-stage pipeline) do not have the floating point unit integrated. Most of the modern day processors support floating point instructions and even the MIPSISA provides support for the same. Adding a simple FP adder, multiplier, etc should be enough for the project. The project would require similar updates to the C-model as well which would help in checking the progress on the RTL. 
 
-**Links:** [FP Adder](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/fp-adder.png), [MIPSISA](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/MIPSISA.pdf)
+**Difficulty:** Intermediate 
 
 **Skills Required:** Verilog, C, Computer Architecture basics
+
+**Links:** [FP Adder](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/fp-adder.png), [MIPSISA](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/MIPSISA.pdf)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
@@ -20,9 +22,11 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Description:** Tomasulo’s algorithm is a computer architecture hardware algorithm for dynamic scheduling of instructions that allows out-of-order execution, designed to efficiently utilize multiple execution units. This could be used to create one of the most simplistic out-of-order core. There are many researchers currently working on optimising the instruction throughput hence it becomes essential to have an out-of-order core implementation within SimpleCPU. The project involves advanced computer architecture knowledge along with a good control over Verilog and C. 
 
-**Links:** [System Architecture](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/tomasulo.png), [Tomasulo Algorithm](https://en.wikipedia.org/wiki/Tomasulo_algorithm)
+**Difficulty:** Advanced 
 
 **Skills Required:** Advanced Computer Architecture, Verilog, C
+
+**Links:** [System Architecture](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/tomasulo.png), [Tomasulo Algorithm](https://en.wikipedia.org/wiki/Tomasulo_algorithm)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
@@ -30,15 +34,19 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Description:** SimpleCPU repo currently contains the MIPS single-cycle and pipeline implementations only. Though most of the universities use MIPS in their Computer Architecture labs, it would be good to have other implementations as well. RISC-V, LC-3b machine could be some of the cores which would make a good project. The project would involve updating the hex_gen tool, C-models and the HDL implementation. 
 
-**Links:** [RISCV ISA](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-54.pdf), [LC3b ISA] (https://courses.engr.illinois.edu/ece411/mp/LC3b_ISA.pdf)
+**Difficulty:** Intermediate 
 
 **Skills Required:** C/C++, Verilog/VHDL
+
+**Links:** [RISCV ISA](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-54.pdf), [LC3b ISA] (https://courses.engr.illinois.edu/ece411/mp/LC3b_ISA.pdf)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
 ###**Converting the current C-models/hex gen into an object-oriented platform**
 
 **Description:** All the C-models as well as the hex-gen tools have been written in pure C. For code re-usability it would be essential to convert the current implementation into an object oriented version preferably using C++. The student is expected to come up with the entire class flow framework and then integrate the same to the SimpleCPU project. 
+
+**Difficulty:** Beginner/Intermediate 
 
 **Skills Required:** C++, Object Oriented Concepts, Basic Computer Architecture
 
@@ -48,9 +56,11 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Description:** UVM has become the standard methodology to test and verify the HDL code for integrated circuits. The UVM class library brings much automation to the SystemVerilog language such as sequences and data automation features (packing, copy, compare) etc. The project involves converting the current testbenches into an UVM based methodology. The project requires a good command on systemVerilog as well as verilog. 
 
-**Links:** [UVM Basics](https://www.doulos.com/knowhow/sysverilog/uvm/)
+**Difficulty:** Advanced 
 
 **Skills Required:** Advanced System Verilog, UVM
+
+**Links:** [UVM Basics](https://www.doulos.com/knowhow/sysverilog/uvm/)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
@@ -58,9 +68,11 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Description:** The current processor implementations lack Caches and support for multi-core simulation. It would make an interesting project to implement both the L1 I-side and D-side caches and an external L2 cache (which may act like a snoop filter as well). Once these components are added the project could be further extended to include a multi-core implementation as well. This would require updates to the SimpleCPU testbench infrastructure to support multi-core simulations. 
 
-**Links:** [Cache Architecture](https://cseweb.ucsd.edu/classes/fa14/cse240A-a/pdf/08/CSE240A-MBT-L15-Cache.ppt.pdf)
+**Difficulty:** Advanced 
 
 **Skills Required:** Verilog, Advanced Computer Architecture, Multi-core simulations
+
+**Links:** [Cache Architecture](https://cseweb.ucsd.edu/classes/fa14/cse240A-a/pdf/08/CSE240A-MBT-L15-Cache.ppt.pdf)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
@@ -68,9 +80,11 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Description:** There are number of interesting branch predictor and hardware prefetcher algorithms. These RTL blocks are usually added for optimising processor performance and hence don't cause any functional errors. The development of such blocks should be parameterized such that the end user should be able to plug it in any of the implementations. Since these modules are responsible for improving performance - the project should also implement a flow to measure these performance numbers. 
 
-**Links:** [Branch Prediction techniques in MIPS](http://home.deib.polimi.it/silvano/FilePDF/ARC-MULTIMEDIA/Lesson_2_Branch_Prediction.pdf), [Prefetching Techniques](http://www.ece.cmu.edu/~ece447/s15/lib/exe/fetch.php?media=onur-447-spring15-lecture25-prefetching-afterlecture.pdf)
+**Difficulty:** Advanced 
 
 **Skills Required:** Advanced Computer Architecture, C/C++, Verilog/VHDL
+
+**Links:** [Branch Prediction techniques in MIPS](http://home.deib.polimi.it/silvano/FilePDF/ARC-MULTIMEDIA/Lesson_2_Branch_Prediction.pdf), [Prefetching Techniques](http://www.ece.cmu.edu/~ece447/s15/lib/exe/fetch.php?media=onur-447-spring15-lecture25-prefetching-afterlecture.pdf)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
@@ -78,9 +92,11 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Description:** Most of the modern day processors support a hardware based virtual address to physical address mapping. The project involves developing the Translation Look-aside buffers and a complete Memory Management Unit (MMU) module to enable virtual memory support to the processor. The modules should be generic enough to support binding with caches as well. 
 
-**Links:** [Paging hardware](http://surendar.chandrabrown.org/teach/spr08/cse30341/videos/Lecture20.pdf)
+**Difficulty:** Intermediate 
 
 **Skills Required:** C/C++, Verilog/VHDL, Computer Architecture
+
+**Links:** [Paging hardware](http://surendar.chandrabrown.org/teach/spr08/cse30341/videos/Lecture20.pdf)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
 
@@ -88,8 +104,10 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Description:** Atomic instructions are special hardware instructions that perform an operation on one or more memory locations atomically. An atomic operation either succeeds or fails in its entirety, regardless of what instructions are being executed by other processors. In MIPS there are paired instructions, Load Linked and Store Conditional, that can be used to perform atomic read-modify-write of word and doubleword cached memory locations. Addition of these instructions would ensure the coded sequences to have one of several synchronization primitives, including test-and-set, bit-level locks, semaphores, and sequencers/event counts. 
 
-**Links:** [ISA](http://www.cs.cmu.edu/afs/cs/academic/class/15740-f97/public/doc/mips-isa.pdf)
+**Difficulty:** Intermediate 
 
 **Skills Required:** C/C++, Verilog/VHDL, Synchronization 
+
+**Links:** [ISA](http://www.cs.cmu.edu/afs/cs/academic/class/15740-f97/public/doc/mips-isa.pdf)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
