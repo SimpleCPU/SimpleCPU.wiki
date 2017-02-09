@@ -12,3 +12,25 @@ Setting up modelsim on linux could be tricky but if you follow the steps exactly
  
 ### I am interested in the new processor implementation project. How should I start?
 First of all you should have the SimpleCPU development flow set up and working. Then you could probably start looking at the Instruction set architecture of your chosen implementation. This should give you a good heads up about the project. 
+
+##Project Proposal Template
+
+Writing a good project proposal is the most essential part. You have to elaborate your project and yet be brief about it. When applying for SimpleCPU the project proposal must follow the following template:
+
+* **Title**: SimpleCPU:<Project Title>
+* Student Information
+   - Name
+   - Email
+   - Contact number
+   - **TimeZone**
+   - IRC nick
+   - Other information
+* University Information
+   - University Name
+   - Degree and Major (if any)
+   - Graduation Year
+* Project Abstract
+* Detailed project description
+* Detailed Project Timeline, goals and milestones
+* Your contribution to SimpleCPU (solved issues, bugs, docs, etc)
+* Any other information that you find relevant which would amaze us
