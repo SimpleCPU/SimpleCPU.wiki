@@ -121,3 +121,25 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Links:** [ISA](http://www.cs.cmu.edu/afs/cs/academic/class/15740-f97/public/doc/mips-isa.pdf)
 
 **Contact:** Shoot an email to the simpleCPU mailing list - simplecpu@googlegroups.com with the project title as the subject
+
+##Project Proposal Template
+
+Writing a good project proposal is the most essential part. You have to elaborate your project and yet be brief about it. When applying for SimpleCPU the project proposal must follow the following template:
+
+* **Title**: SimpleCPU:<Project Title>
+* Student Information
+   - Name
+   - Email
+   - Contact number
+   - **TimeZone**
+   - IRC nick
+   - Other information
+* University Information
+   - University Name
+   - Degree and Major (if any)
+   - Graduation Year
+* Project Abstract
+* Detailed project description
+* Detailed Project Timeline, goals and milestones
+* Your contribution to BinPy (solved issues, bugs, docs, etc)
+* Any other information that you find relevant which would amaze us
