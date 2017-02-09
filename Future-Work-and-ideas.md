@@ -16,7 +16,7 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [FP Adder](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/fp-adder.png), [MIPSISA](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/MIPSISA.pdf)
 
-**Contact:** [Rahul Behl](raulbehl@gmail.com)
+**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
 ###**Implementing Tomasulo's Algorithm based Out-of-Order Core**
 
