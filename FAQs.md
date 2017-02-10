@@ -10,6 +10,9 @@ Basically, a first good step for all projects is to get familiar with the Simple
 ### I am unable to setup the modelsim workflow even after following the steps mentioned in wiki?
 Setting up modelsim on linux could be tricky but if you follow the steps exactly as mentioned in the wiki it should just work fine. Though if you still face issues, feel free to contact us either on our freenode channel @freenode.net ##simplecpu or by mailing us - simplecpu@googlegroups.com Make sure you do have the logs ready as our devs would definitely ask for a failing log. 
  
+### How does the SimpleCPU's co-simulation environment works?
+The SimpleCPU simulation is carried out in the following way. The entire simulation can be started by simply running the "run.pl" perl script. The script compiles the model version (the C-models present inside the iss/src/) and dumps the .so file. This .so file is used by the simulator for C-DPI calls. The testbench has certain calls to the model's API for checking the sanity of the RTL simulation. As soon as an instruction retires from the CPU, the model is allowed to run for one cycle. The model loads the instruction from the current PC and then executes it. This is how we are able to check the current PC, the current opcode and the different registers/immediate values used by the instruction. It removes the need for having a self-checking test since now the checking is performed by model itself!
+
 ### I am interested in the new processor implementation project. How should I start?
 First of all you should have the SimpleCPU development flow set up and working. Then you could probably start looking at the Instruction set architecture of your chosen implementation. This should give you a good heads up about the project. 
 
