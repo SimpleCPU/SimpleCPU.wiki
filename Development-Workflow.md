@@ -26,11 +26,10 @@ You are free to name your modules as you please, provided that the following con
 * Array locations are numbered low to high. e.g. 2048x32 bit RAM:
 <pre> reg [31:0] mem_array [0:2047];
 </pre>
-*  '''Don't''' try to indicate the direction of the signal in the name: e.g.  <tt>my_signal_in</tt>  or  <tt>my_signal_i</tt>  is  '''bad''' . Just use  <tt>my_signal</tt> . This makes it much easier to hook up blocks.
 *  '''Do''' use the same name for the signal at all levels of hierarchy.
-*  '''Do''' indicate the direction of a signal as a comment in the signal list:
+*  '''Do''' indicate the direction of a port by appending either _i or _o:
 <pre> my_module (
-     my_signal,  //I: Input from other_module
+     my_signal_i,  //I: Input from other_module
  );
 </pre>
 
@@ -40,7 +39,7 @@ You are free to name your modules as you please, provided that the following con
 
 ## Indenting 
 
-* Use three spaces per indentation level. Expand tabs to spaces to prevent indentation changing based upon editor settings.
+* Use four spaces per indentation level. Expand tabs to spaces to prevent indentation changing based upon editor settings.
 <blockquote>
  Vim users can place the following line near the  ''top'' or  ''bottom'' of each file: <br />
 </blockquote>
