@@ -18,6 +18,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Adding Floating point instructions to the current implementations** |  Set up dev flow, Go throug docs, Understand FP instruction in MIPS hardware | Develop coding strategy, Start working on fast model and hex-gen to support FP instrs | Complete FP implementation in C and hex-gen tool, Start verilog implementation | Complete verilog implementation and flush out any bugs |
+
 ###**Implementing Tomasulo's Algorithm based Out-of-Order Core**
 
 **Description:** Tomasulo’s algorithm is a computer architecture hardware algorithm for dynamic scheduling of instructions that allows out-of-order execution, designed to efficiently utilize multiple execution units. This could be used to create one of the most simplistic out-of-order core. There are many researchers currently working on optimising the instruction throughput hence it becomes essential to have an out-of-order core implementation within SimpleCPU. The project involves advanced computer architecture knowledge along with a good control over Verilog and C. 
@@ -29,6 +35,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Links:** [System Architecture](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/tomasulo.png), [Tomasulo Algorithm](https://en.wikipedia.org/wiki/Tomasulo_algorithm)
 
 **Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
+
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Implementing Tomasulo's Algorithm based Out-of-Order Core** |  Set up dev flow, Go throug docs, Understand OoO concepts | Develop coding plan, Begin algorithm coding in C/C++ | Complete C/C++ implementation and start HDL implementation | Complete HDL implementation and flush out any bugs |
 
 ###**Developing a new processor implementation**
 
@@ -42,6 +54,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com), [Dhruv](mailto:dhruvbhl@gmail.com)
 
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Developing a new processor implementation** |  Set up dev flow, Understand the selected ISA | Choose a subset of ISA to be supported, Complete the simulator | Work on HDL modules/testbenches | Add SimpleCPU's ISS based checking flow and fix away the bugs |
+
 ###**Documentation, Examples and Tutorials**
 
 **Description:** SimpleCPU is a great tool for hardware designers and students who want to design and learn about processor architecture. It reduces the work effort required as SimpleCPU helps the students by using intuitive simulation techniques. It is a great way to make students understand the entire flow for processor architecture design. But the SimpleCPU library lacks a good tutorial/lab section. So most of the time, people find it difficult to understand the underlying concept without actually implementing it. We would like someone to study SimpleCPU code-base properly and make a proper lab tutorial and documentation for SimpleCPU.
@@ -52,6 +70,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com)
 
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Documentation, Examples and Tutorials** |  Set up dev flow, Start reading various tool's Wiki | Plan few lab tutorials, start updating code to omit tutorial section | Start documenting the labs | Fix any bugs and Check-in the labs/tutorial |
+
 ###**Converting the current C-models/hex gen into an object-oriented platform**
 
 **Description:** All the C-models as well as the hex-gen tools have been written in pure C. For code re-usability it would be essential to convert the current implementation into an object oriented version preferably using C++. The student is expected to come up with the entire class flow framework and then integrate the same to the SimpleCPU project. 
@@ -61,6 +85,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Skills Required:** C++, Object Oriented Concepts, Basic Computer Architecture
 
 **Contact:** [Dhruv](mailto:dhruvbhl@gmail.com)
+
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Converting the current C-models/hex gen into an object-oriented platform** |  Set up dev flow, Understand the C-models and hex gen code base | Plan an OOP structure, Begin updating the tools | Setup tools to work in current env | Test and fix bugs which may come |
 
 ###**Developing Universal Verification Methodology (UVM) based testbenches for advanced verification**
 
@@ -74,6 +104,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Developing Universal Verification Methodology (UVM) based testbenches for advanced verification** |  Set up dev flow, Understand UVM | Plan UVM based flow, Begin SV coding | Have one implementation support UVM | Test the flow with the new UVM testbenches and fix/report new bugs found |
+
 ###**Developing memory hierarchy by adding caches to the CPUs and models to create a multi-core system**
 
 **Description:** The current processor implementations lack Caches and support for multi-core simulation. It would make an interesting project to implement both the L1 I-side and D-side caches and an external L2 cache (which may act like a snoop filter as well). Once these components are added the project could be further extended to include a multi-core implementation as well. This would require updates to the SimpleCPU testbench infrastructure to support multi-core simulations. 
@@ -85,6 +121,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Links:** [Cache Architecture](https://cseweb.ucsd.edu/classes/fa14/cse240A-a/pdf/08/CSE240A-MBT-L15-Cache.ppt.pdf)
 
 **Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
+
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Developing memory hierarchy by adding caches to the CPUs and models to create a multi-core system** |  Set up dev flow, Plan the entire multi-core architecture | Start adding caches to model and RTL | Integrate caches to one implementation, Update TB to support multi-core sims  | Complete the flow and test it using hex-gen |
 
 ###**Developing various branch predictor and hardware prefetcher algorithms and adding flow to measure performance numbers**
 
@@ -98,6 +140,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com), [Rahul Behl](mailto:raulbehl@gmail.com)
 
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Developing various branch predictor and hardware prefetcher algorithms and adding flow to measure performance numbers** |  Set up dev flow, Read docs, Plan perf flow | Start coding various algo for model and RTL | Develop the perf flow to work on various impls | Run perf tests and compare diff algo |
+
 ###**Adding virtual memory support to the processor and the C-model**
 
 **Description:** Most of the modern day processors support a hardware based virtual address to physical address mapping. The project involves developing the Translation Look-aside buffers and a complete Memory Management Unit (MMU) module to enable virtual memory support to the processor. The modules should be generic enough to support binding with caches as well. 
@@ -110,6 +158,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Contact:** [Dhruv](mailto:dhruvbhl@gmail.com), [Rahul Behl](mailto:raulbehl@gmail.com)
 
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Adding virtual memory support to the processor and the C-model** |  Set up dev flow, Read about TLBs | Begin updating model and RTL to support VM | Complete support for single stage VA-PA | Test the entire flow and fix bugs |
+
 ###**Adding atomic load linked and store conditional instructions to MIPS**
 
 **Description:** Atomic instructions are special hardware instructions that perform an operation on one or more memory locations atomically. An atomic operation either succeeds or fails in its entirety, regardless of what instructions are being executed by other processors. In MIPS there are paired instructions, Load Linked and Store Conditional, that can be used to perform atomic read-modify-write of word and doubleword cached memory locations. Addition of these instructions would ensure the coded sequences to have one of several synchronization primitives, including test-and-set, bit-level locks, semaphores, and sequencers/event counts. 
@@ -121,6 +175,12 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Links:** [ISA](http://www.cs.cmu.edu/afs/cs/academic/class/15740-f97/public/doc/mips-isa.pdf)
 
 **Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
+
+**Suggested Timeline:**
+
+| Project Title | Q1            | Q2            | Q3     | Q4 |
+| ---------------  | --------------- |:-------------:| :-------:| -----|
+|**Adding atomic load linked and store conditional instructions to MIPS** |  Set up dev flow, Read about atomic ops | Add and test atomic ops to model | Start updating RTL for atomic ops | Integrate model checking and fix bugs |
 
 ***Still got questions? Check out our [FAQ](https://github.com/SimpleCPU/SimpleCPU/wiki/FAQs) page to get some help :)***
 
