@@ -138,8 +138,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Skills Required:** C/C++, Verilog/VHDL, Computer Architecture
 
-**Contact:** [Dhruv](mailto:dhruvbhl@gmail.com), [Rahul Behl](mailto:raulbehl@gmail.com)
-
 **Suggested Timeline:**
 
 | Project Title | Q1            | Q2            | Q3     | Q4 |
