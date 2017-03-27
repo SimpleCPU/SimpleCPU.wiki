@@ -16,8 +16,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [FP Adder](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/fp-adder.png), [MIPSISA](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/MIPSISA.pdf)
 
-**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
-
 **Suggested Timeline:**
 
 | Project Title | Q1            | Q2            | Q3     | Q4 |
@@ -33,8 +31,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Skills Required:** Advanced Computer Architecture, Verilog, C
 
 **Links:** [System Architecture](https://github.com/SimpleCPU/SimpleCPU/blob/master/mips/references/tomasulo.png), [Tomasulo Algorithm](https://en.wikipedia.org/wiki/Tomasulo_algorithm)
-
-**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
 **Suggested Timeline:**
 
@@ -52,8 +48,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [RISCV ISA](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-54.pdf), [LC3b ISA] (https://courses.engr.illinois.edu/ece411/mp/LC3b_ISA.pdf)
 
-**Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com), [Dhruv](mailto:dhruvbhl@gmail.com)
-
 **Suggested Timeline:**
 
 | Project Title | Q1            | Q2            | Q3     | Q4 |
@@ -67,8 +61,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Difficulty:** Beginner 
 
 **Skills Required:** C/C++, Verilog
-
-**Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com)
 
 **Suggested Timeline:**
 
@@ -84,8 +76,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Skills Required:** C++, Object Oriented Concepts, Basic Computer Architecture
 
-**Contact:** [Dhruv](mailto:dhruvbhl@gmail.com)
-
 **Suggested Timeline:**
 
 | Project Title | Q1            | Q2            | Q3     | Q4 |
@@ -99,8 +89,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Difficulty:** Advanced 
 
 **Skills Required:** Advanced System Verilog, UVM
-
-**Links:** [UVM Basics](https://www.doulos.com/knowhow/sysverilog/uvm/)
 
 **Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
 
@@ -120,8 +108,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [Cache Architecture](https://cseweb.ucsd.edu/classes/fa14/cse240A-a/pdf/08/CSE240A-MBT-L15-Cache.ppt.pdf)
 
-**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
-
 **Suggested Timeline:**
 
 | Project Title | Q1            | Q2            | Q3     | Q4 |
@@ -138,8 +124,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [Branch Prediction techniques in MIPS](http://home.deib.polimi.it/silvano/FilePDF/ARC-MULTIMEDIA/Lesson_2_Branch_Prediction.pdf), [Prefetching Techniques](http://www.ece.cmu.edu/~ece447/s15/lib/exe/fetch.php?media=onur-447-spring15-lecture25-prefetching-afterlecture.pdf)
 
-**Contact:** [Sanchi Gupta](mailto:guptasanchi2007@gmail.com), [Rahul Behl](mailto:raulbehl@gmail.com)
-
 **Suggested Timeline:**
 
 | Project Title | Q1            | Q2            | Q3     | Q4 |
@@ -153,8 +137,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 **Difficulty:** Intermediate 
 
 **Skills Required:** C/C++, Verilog/VHDL, Computer Architecture
-
-**Links:** [Paging hardware](http://surendar.chandrabrown.org/teach/spr08/cse30341/videos/Lecture20.pdf)
 
 **Contact:** [Dhruv](mailto:dhruvbhl@gmail.com), [Rahul Behl](mailto:raulbehl@gmail.com)
 
@@ -174,8 +156,6 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 
 **Links:** [ISA](http://www.cs.cmu.edu/afs/cs/academic/class/15740-f97/public/doc/mips-isa.pdf)
 
-**Contact:** [Rahul Behl](mailto:raulbehl@gmail.com)
-
 **Suggested Timeline:**
 
 | Project Title | Q1            | Q2            | Q3     | Q4 |
@@ -183,25 +163,3 @@ If you have a project idea relevant to SimpleCPU or you feel that the project wo
 |**Adding atomic load linked and store conditional instructions to MIPS** |  Set up dev flow, Read about atomic ops | Add and test atomic ops to model | Start updating RTL for atomic ops | Integrate model checking and fix bugs |
 
 ***Still got questions? Check out our [FAQ](https://github.com/SimpleCPU/SimpleCPU/wiki/FAQs) page to get some help :)***
-
-## Project Proposal Template
-
-Writing a good project proposal is the most essential part. You have to elaborate your project and yet be brief about it. When applying for SimpleCPU the project proposal must follow the following template:
-
-* **Title**: SimpleCPU:<Project Title>
-* Student Information
-   - Name
-   - Email
-   - Contact number
-   - **TimeZone**
-   - IRC nick
-   - Other information
-* University Information
-   - University Name
-   - Degree and Major (if any)
-   - Graduation Year
-* Project Abstract
-* Detailed project description
-* Detailed Project Timeline, goals and milestones
-* Your contribution to SimpleCPU (solved issues, bugs, docs, etc)
-* Any other information that you find relevant which would amaze us
